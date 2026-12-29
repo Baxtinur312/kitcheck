@@ -1,0 +1,35 @@
+{
+  "parameters": 29177,
+  "input": [
+    1,
+    6,
+    96,
+    160
+  ],
+  "output": [
+    1,
+    1,
+    24,
+    40
+  ],
+  "op_counts": {
+    "Conv": 7,
+    "Relu": 6
+  },
+  "float_bytes": 117212,
+  "int8_bytes": 37999,
+  "frames": 119,
+  "max_float_logit_error": 2.1457672119140625e-06,
+  "same_float_top": 119,
+  "same_quant_top": 113,
+  "mean_quant_sigmoid_error": 0.0018719261181501655,
+  "cpu_median_ms_float_quant": [
+    0.7375889999821084,
+    0.487928000438842
+  ],
+  "cpu_p95_ms_float_quant": [
+    1.0770003988000094,
+    0.9602372983863461
+  ],
+  "hardware": "CPU inference only; no DX-COM compile, NPU run or Pi power measurement"
+}

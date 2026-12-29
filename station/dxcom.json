@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "crop": [
+      1,
+      3,
+      32,
+      32
+    ]
+  },
+  "calibration_method": "ema",
+  "calibration_num": 128,
+  "default_loader": {
+    "dataset_path": "./board_inputs/calibrate",
+    "file_extensions": [
+      "png"
+    ],
+    "preprocessings": [
+      {
+        "div": {
+          "x": 255
+        }
+      },
+      {
+        "transpose": {
+          "axis": [
+            2,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "expandDim": {
+          "axis": 0
+        }
+      }
+    ]
+  }
+}

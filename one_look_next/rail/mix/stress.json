@@ -1,0 +1,23 @@
+{
+  "full": {
+    "n": 360,
+    "rejected": 0,
+    "correct": 249,
+    "good_advice": 6,
+    "bad_advice": 0
+  },
+  "framed": {
+    "n": 360,
+    "rejected": 4,
+    "correct": 293,
+    "good_advice": 29,
+    "bad_advice": 0
+  },
+  "perturbed": {
+    "n": 360,
+    "rejected": 0,
+    "correct": 260,
+    "good_advice": 13,
+    "bad_advice": 0
+  }
+}

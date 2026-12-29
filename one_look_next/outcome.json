@@ -1,0 +1,140 @@
+{
+ "n": 54,
+ "primary": "dense",
+ "counts": {
+  "rank": 29,
+  "template": 28,
+  "flow": 21,
+  "rival": 29,
+  "dense": 29,
+  "auto": 28,
+  "matched": 27,
+  "assist": 35
+ },
+ "strongest": "rank",
+ "gain": 0.0,
+ "gain_ci": [
+  -0.2222222222222222,
+  0.11111111111111116
+ ],
+ "exact_accuracy_ci": [
+  0.3960949557207088,
+  0.6737753698957205
+ ],
+ "passed": false,
+ "exact_vs_controls": {
+  "rank": {
+   "wins": 11,
+   "losses": 11,
+   "p": 1.0
+  },
+  "template": {
+   "wins": 14,
+   "losses": 13,
+   "p": 1.0
+  },
+  "flow": {
+   "wins": 17,
+   "losses": 9,
+   "p": 0.16863754391670227
+  },
+  "rival": {
+   "wins": 15,
+   "losses": 15,
+   "p": 1.0
+  }
+ },
+ "assist_minus_matched": 0.14814814814814814,
+ "paired_assist_vs_matched": {
+  "wins": 19,
+  "losses": 11,
+  "p": 0.20048842206597334
+ },
+ "assist_gain_ci": [
+  -0.05555555555555547,
+  0.33333333333333337
+ ],
+ "subsets": {
+  "fixed": {
+   "n": 29,
+   "counts": {
+    "rank": 13,
+    "template": 14,
+    "flow": 12,
+    "rival": 12,
+    "dense": 15,
+    "auto": 14,
+    "matched": 13,
+    "assist": 14
+   },
+   "lead": 1
+  },
+  "moving": {
+   "n": 25,
+   "counts": {
+    "rank": 16,
+    "template": 14,
+    "flow": 9,
+    "rival": 17,
+    "dense": 14,
+    "auto": 14,
+    "matched": 14,
+    "assist": 21
+   },
+   "lead": -3
+  },
+  "changed": {
+   "n": 25,
+   "counts": {
+    "rank": 0,
+    "template": 9,
+    "flow": 9,
+    "rival": 14,
+    "dense": 11,
+    "auto": 12,
+    "matched": 12,
+    "assist": 15
+   },
+   "lead": -3
+  },
+  "same": {
+   "n": 29,
+   "counts": {
+    "rank": 29,
+    "template": 19,
+    "flow": 12,
+    "rival": 15,
+    "dense": 18,
+    "auto": 16,
+    "matched": 15,
+    "assist": 20
+   },
+   "lead": -11
+  },
+  "advised": {
+   "n": 1,
+   "counts": {
+    "rank": 1,
+    "template": 1,
+    "flow": 0,
+    "rival": 1,
+    "dense": 1,
+    "auto": 1,
+    "matched": 1,
+    "assist": 1
+   },
+   "lead": 0
+  }
+ },
+ "sums": {
+  "steps": 400,
+  "bad": 175,
+  "survives": 7,
+  "flips": 143,
+  "hits": 432,
+  "total": 800,
+  "neural_s": 7.481129894971673,
+  "frames": 4064,
+  "missing": 1
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 977,
+  "epochs": 36,
+  "train_examples": 7614,
+  "params": 136210,
+  "torch_onnx_agreement": 360,
+  "n": 360,
+  "max_logit_difference": 1.52587890625e-05
+}

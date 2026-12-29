@@ -1,0 +1,23 @@
+{
+ "fit": 1614,
+ "calibration": 320,
+ "params": 90970,
+ "max_logit_difference": 1.9073486328125e-05,
+ "same_top": 960,
+ "crops": 960,
+ "cnn": {
+  "temp": 0.9894288442672228,
+  "clean": 0.984375,
+  "partial": 0.9421875
+ },
+ "linear": {
+  "temp": 1.0325235673294786,
+  "clean": 0.965625,
+  "partial": 0.8578125
+ },
+ "template": {
+  "temp": 0.1722871594983697,
+  "clean": 0.96875,
+  "partial": 0.896875
+ }
+}

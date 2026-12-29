@@ -1,0 +1,33 @@
+{
+  "guards": {
+    "unchanged": 12,
+    "retry after refusal": 216,
+    "wrong slot": 12,
+    "two slots": 12,
+    "all instead of one": 12,
+    "detached crop": 12,
+    "marker absent": 12,
+    "missing corner": 12,
+    "tray movement": 12,
+    "tray swap": 12,
+    "other label rotated": 12,
+    "blank": 12,
+    "washout": 12,
+    "color obstruction": 12,
+    "replacement writing": 12,
+    "misalignment": 12,
+    "list changed": 12,
+    "timeout": 12,
+    "partial instead of row": 12,
+    "retry after result": 12,
+    "corrected_fault_challenges": 4
+  },
+  "two_outside": {
+    "one_n": 30,
+    "one_suggestions": 0,
+    "one_binary_faults_detected": 30,
+    "whole_n": 30,
+    "whole_suggestions": 0,
+    "whole_binary_faults_detected": 30
+  }
+}

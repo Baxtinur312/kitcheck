@@ -1,0 +1,7 @@
+{
+  "float_bytes": 544776,
+  "qdq_bytes": 148749,
+  "macs_per_crop": 7053824,
+  "conv": 8,
+  "relu": 7
+}

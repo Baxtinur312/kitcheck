@@ -1,0 +1,34 @@
+{
+  "hardware": "x86_64",
+  "engine": "ONNX Runtime CPU only",
+  "model": "6fbccce01ef3e659cd935a4ab16b8ca69562663547de792bc0dfd7b928c9b603",
+  "comparison": {
+    "probes": 64,
+    "packing_preserves_top": 64,
+    "same_top": 64,
+    "median_cosine": 0.999999999999815,
+    "mean_logit_error": 0.0
+  },
+  "fixture_processing": {
+    "before": {
+      "n": 100,
+      "median_ms": 21.64,
+      "p95_ms": 23.138
+    },
+    "second_one": {
+      "n": 50,
+      "median_ms": 18.868,
+      "p95_ms": 21.254
+    },
+    "second_whole": {
+      "n": 50,
+      "median_ms": 21.532,
+      "p95_ms": 22.904
+    },
+    "direct": {
+      "n": 50,
+      "median_ms": 20.803,
+      "p95_ms": 22.765
+    }
+  }
+}

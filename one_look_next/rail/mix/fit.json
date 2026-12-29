@@ -1,0 +1,38 @@
+{
+ "fit": 6000,
+ "calibration": 2000,
+ "params": 90970,
+ "max_logit_difference": 1.9073486328125e-05,
+ "same_top": 4000,
+ "crops": 4000,
+ "cnn": {
+  "clear": {
+   "temp": 1.333498129022177,
+   "accuracy": 0.986
+  },
+  "masked": {
+   "temp": 1.0325235673294786,
+   "accuracy": 0.937
+  }
+ },
+ "linear": {
+  "clear": {
+   "temp": 1.0774952875771036,
+   "accuracy": 0.8855
+  },
+  "masked": {
+   "temp": 0.9085602964160703,
+   "accuracy": 0.757
+  }
+ },
+ "template": {
+  "clear": {
+   "temp": 0.09089119578502079,
+   "accuracy": 0.923
+  },
+  "masked": {
+   "temp": 0.04594892096912426,
+   "accuracy": 0.85
+  }
+ }
+}

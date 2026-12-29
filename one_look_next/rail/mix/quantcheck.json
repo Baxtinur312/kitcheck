@@ -1,0 +1,27 @@
+{
+ "float_bytes": 364064,
+ "int8_bytes": 102548,
+ "conv": 8,
+ "relu": 7,
+ "device": "CPU only",
+ "masked": {
+  "n": 2000,
+  "same_top": 1996,
+  "float_hits": 1863,
+  "int8_hits": 1861,
+  "median_ms_float_quant": [
+   0.12215349943289766,
+   0.09227150076185353
+  ]
+ },
+ "clear": {
+  "n": 2000,
+  "same_top": 1998,
+  "float_hits": 1972,
+  "int8_hits": 1973,
+  "median_ms_float_quant": [
+   0.12212350065965438,
+   0.09229499937646324
+  ]
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "summary": {
+  "stable": {
+   "direct": 20,
+   "tags": 20,
+   "station": 20,
+   "refused": 0
+  },
+  "slip": {
+   "direct": 20,
+   "tags": 20,
+   "station": 0,
+   "refused": 20
+  },
+  "swap": {
+   "direct": 20,
+   "tags": 0,
+   "station": 0,
+   "refused": 20
+  }
+ },
+ "cases": [
+  {
+   "id": 0,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 0,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 0,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 1,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 1,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 1,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 2,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 2,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 2,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 3,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 3,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 3,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 4,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 4,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 4,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 5,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 5,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 5,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 6,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 6,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 6,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 7,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 7,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 7,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 8,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 8,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 8,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 9,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 9,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 9,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 10,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 10,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 10,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 11,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 11,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 11,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 12,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 12,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 12,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 13,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 13,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 13,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 14,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 14,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 14,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 15,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 15,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 15,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 16,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 16,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 16,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 17,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 17,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 17,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 18,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 18,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 18,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  },
+  {
+   "id": 19,
+   "kind": "stable",
+   "direct": true,
+   "tags": true,
+   "station": true,
+   "reason": null
+  },
+  {
+   "id": 19,
+   "kind": "slip",
+   "direct": true,
+   "tags": true,
+   "station": false,
+   "reason": "Visible handwriting changed. Check for a swap or obstruction."
+  },
+  {
+   "id": 19,
+   "kind": "swap",
+   "direct": true,
+   "tags": false,
+   "station": false,
+   "reason": "The tray order changed."
+  }
+ ],
+ "development_only": true,
+ "plan_sha256": "c7537289efdf732ca5521398f3e4a8db6e0f4ce424d84a2f27736b0e23b9df8f"
+}
